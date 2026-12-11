@@ -78,7 +78,7 @@ api.Hints.style(`
 `);
 
 // Pattern to match "next"/"previous" links
-settings.nextLinkRegex = /\b(next|more|older|nästa|framåt)\b|forward>|[›→»≫]|>>/i;
+settings.nextLinkRegex = /\b(next|more|nästa|framåt)\b|forward>|[›→»≫]|>>/i;
 settings.prevLinkRegex = /\b(previous page|prev|previous|newer|back|föregående|bakåt)\b|[<‹←«≪]/i;
 
 // ---------------------------------------------------------------------------
